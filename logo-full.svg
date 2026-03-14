@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <!-- ICON -->
+  <g transform="translate(40, 42) scale(0.7)">
+    <!-- Right face -->
+    <polygon points="0,0 35,-20 35,20 0,40" fill="#111111"/>
+    <!-- Left face -->
+    <polygon points="0,0 -35,-20 -35,20 0,40" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Top face -->
+    <polygon points="0,0 -35,-20 0,-40 35,-20" fill="#FF5500"/>
+    <!-- Inner accent -->
+    <polygon points="0,-10 -15,-18 0,-26 15,-18" fill="#FFFFFF"/>
+  </g>
+
+  <!-- TEXT -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" transform="translate(90, 36)">
+    <text font-weight="700" font-size="20" fill="#111111" letter-spacing="-0.5">Institute of</text>
+    <text font-weight="900" font-size="22" y="24" fill="#FF5500" letter-spacing="-0.5">Digital Risk.</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <g transform="translate(50, 50)">
+    <!-- Back/Right face (Black) -->
+    <polygon points="0,0 35,-20 35,20 0,40" fill="#111111"/>
+    <!-- Left face (White with slight tint or stroke for visibility on white background) -->
+    <polygon points="0,0 -35,-20 -35,20 0,40" fill="#FFFFFF" stroke="#111111" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Top face (Orange) -->
+    <polygon points="0,0 -35,-20 0,-40 35,-20" fill="#FF5500"/>
+    
+    <!-- Inner geometric emphasis: smaller floating cube slice or line -->
+    <!-- A cut-out / nested element to suggest structure & digital nature -->
+    <polygon points="0,-10 -15,-18 0,-26 15,-18" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+</svg>

@@ -1,0 +1,3 @@
+# IDR Logo Design Note
+
+The logo employs an isometric, geometric cube that conceptually conveys solid structure, multi-dimensional risk, and rigorous process. The stark visual contrast of the palette—vibrant orange, crisp white, and authoritative black—communicates both an energetic tech edge and the serious nature of the regulatory sector. A smaller nestled white polygonal slice on the top face symbolically echoes 'innovation' or 'academic insight' surfacing from within, creating a modern, scalable visual mark that works perfectly from website headers to mobile favicons.
